@@ -1,0 +1,25 @@
+{
+  "name": "gcclb-drive-cleanup",
+  "version": "1.0.0",
+  "description": "CLI tool to clean up DaVinci Resolve Project Archives (*.dra) from Google Drive shared folders",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "google-auth-library": "^10.6.1",
+    "googleapis": "^171.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

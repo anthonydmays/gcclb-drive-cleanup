@@ -1,0 +1,16 @@
+node_modules/
+dist/
+
+# Environment and credentials
+.env
+credentials.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
